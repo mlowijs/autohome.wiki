@@ -1,0 +1,1 @@
+# HTTP binder (type = "http")
