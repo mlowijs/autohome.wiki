@@ -1,2 +1,5 @@
 ## Type
 "bt"
+
+## Properties
+
