@@ -1,6 +1,7 @@
 Things represent things in your house.
 
 ## Properties
-| Name | Required | Description |
-| ---- | -------- | ----------- |
-| name | no | Human-readable name of the thing. |
+| Name | Type | Required | Description |
+| ---- | ---- | -------- | ----------- |
+| bindings | array | no | List of bindings for the thing. |
+| name | string | no | Human-readable name of the thing. |
