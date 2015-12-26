@@ -1,0 +1,1 @@
+Things represent things in your house.
