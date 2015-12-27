@@ -8,8 +8,7 @@ Things represent things in your house.
 | valueSet | function | no | Called when the value of the thing is set. |
 
 ## Value
-When setting the value of a thing, the value will be parsed to determine the type of the value, if it is a string.
-The value could be parsed to become one of the following types:
+When setting the value of a thing, if the value is a `string`, a parser will try to determine the type of the value. The table below outlines which types the value could be converted to.
 
 | Value | Will become of type |
 | ----- | ------------------- |
