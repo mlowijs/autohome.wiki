@@ -4,5 +4,5 @@
 * [[Bluetooth|Bluetooth binder]]
 * [[HTTP|HTTP binder]]
 
-# API
+# For developers
 * [[Binder|Binder]]
