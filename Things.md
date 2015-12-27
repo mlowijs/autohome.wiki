@@ -14,6 +14,6 @@ The value could be parsed to become one of the following types:
 | Value | Will become of type |
 | ----- | ------------------- |
 | `"true"`, `"false"` | boolean |
-| `"2015-01-01"`, `"2015-01-01T12:53:37"`, `"2015-01-01T12:53:37+0200"` | Date |
+| `"2015-01-01"`, `"2015-01-01T12:53:37"`, `"2015-01-01T12:53:37+0200"`, `"2015-01-01T12:53:37.12345"` | Date |
 | `"10"`, `"5.34"`, `"3.14e12"` | number |
 | Any other string. | string |
