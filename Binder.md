@@ -10,4 +10,4 @@ Must be overridden to return a unique key for your binder. This key is used in t
 
 ## Virtual functions
 ### `validateBinding(binding: Binding): boolean|string`
-Can be overridden to validate properties of a binding. Return the name of an invalid property to log it as an error and discard the binding, or `true` if the properties are valid and binding can be performed.
+Can be overridden to validate properties of a binding. Return the name of an invalid property to log it as an error and discard the binding, or `true` if the properties are valid and binding can be performed. Will return `true` if not overridden.
