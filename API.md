@@ -1,5 +1,5 @@
 AutoHome provides a REST API to perform actions.
-Routes are described below as ExpressJS routes.
+Routes are described below as [Express](http://expressjs.com/en/guide/routing.html) routes.
 
 ## Things
 
