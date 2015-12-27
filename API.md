@@ -8,5 +8,5 @@ Sets the value of the thing with id `thingId` to `value`. Will use the default v
 
 | Status code | Description |
 | ----------- | ----------- |
-| 200 | Value was set correctly. |
+| 200 | Value was successfully set. |
 | 404 | There is no thing with the specified ID. |
