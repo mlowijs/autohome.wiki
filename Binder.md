@@ -2,6 +2,8 @@ Creating a custom binder is done by extending the `Binder` class.
 This class contains a few functions that must or could be overridden in your custom binder.
 
 ## Functions
+### `bind(thing: Thing, binding: Binding): boolean`
+Must be used to install the binding. Returning `false` from this function will ignore this binding.
 
 ### `getType(): string`
 Must return a unique key for your binder. This key is used in the `type` property in the binding on a thing.
