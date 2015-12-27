@@ -1,0 +1,1 @@
+Creating a custom binder is done by extending the `Binder` class.
