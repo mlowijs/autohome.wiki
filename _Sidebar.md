@@ -5,5 +5,5 @@
 * [[HTTP|HTTP binder]]
 
 # For developers
-* [[Binder|Binder]]
 * [[API|API]]
+* [[Binder|Binder]]
