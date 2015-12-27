@@ -4,7 +4,7 @@ This class contains a few functions that must or could be overridden in your cus
 ## Functions
 
 ### `getType(): string`
-**MUST** return a unique key for your binder. This key is used in the `type` property in the binding on a thing.
+Must return a unique key for your binder. This key is used in the `type` property in the binding on a thing.
 
 ### `validateBinding(binding: Binding): boolean|string`
-T
+Could be used to validate properties on the binding of a thing. Return the name of an invalid property to log it as an error and stop binding, or `true` if the properties are valid.
