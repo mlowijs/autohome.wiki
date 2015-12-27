@@ -3,4 +3,4 @@ This class contains a few functions that must or could be overridden in your cus
 
 ## Functions
 
-### `getType()`
+### `getType() : string`
