@@ -2,7 +2,8 @@ Creating a custom binder is done by extending the `Binder` class.
 This class contains a few functions that must or could be overridden in your custom binder.
 
 ## Functions
-### `bind(thing: Thing, binding: Binding): boolean`
+### `@abstract 
+bind(thing: Thing, binding: Binding): boolean`
 Must be used to install the binding. Returning `false` from this function will ignore this binding.
 
 ### `getType(): string`
