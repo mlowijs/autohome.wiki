@@ -6,7 +6,7 @@ This class contains a few functions that must or could be overridden in your cus
 Must be overridden. Can be used to perform setup of the binding. Returning `false` from this function will discard this binding.
 
 ### `getType(): string`
-Must return a unique key for your binder. This key is used in the `type` property in the binding on a thing.
+Must be overridden to return a unique key for your binder. This key is used in the `type` property in the binding on a thing.
 
 ## Virtual functions
 ### `validateBinding(binding: Binding): boolean|string`
