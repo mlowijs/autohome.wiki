@@ -3,7 +3,7 @@ Routes below are expressed in [Express route syntax](http://expressjs.com/en/gui
 
 ## Things
 
-### `PUT /:thingId/:value`
+### `PUT /api/:thingId/:value`
 Sets the value of the thing with id `thingId` to `value`. Will use the default value parser to determine the correct type.
 
 | Status code | Description |
