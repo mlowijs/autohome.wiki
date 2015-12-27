@@ -13,6 +13,6 @@ When setting the value of a thing, if the value is a `string`, a parser will try
 | Value | Will become of type |
 | ----- | ------------------- |
 | `"true"`, `"false"` | boolean |
-| Dates with Moment.js format `"YYYY-MM-ddTHH:mm:ss.SSSZZ"` | Date |
+| Strings with [Moment.js format](http://momentjs.com/docs/#/displaying/) `"YYYY-MM-ddTHH:mm:ss.SSSZZ"` | Date |
 | `"10"`, `"5.34"`, `"3.14e12"` | number |
 | Any other string. | string |
