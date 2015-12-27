@@ -13,6 +13,6 @@ When setting the value of a thing, if the value is a `string`, a parser will try
 | Value | Will become of type |
 | ----- | ------------------- |
 | `"true"`, `"false"` | boolean |
-| `"2015-01-01"`, `"2015-01-01T12:53:37"`, `"2015-01-01T12:53:37.12345"`, `"2015-01-01T12:53:37+0200"`, `"2015-01-01T12:53:37.12345+0200"` | Date |
+| ISO-8601 formatted dates (MomentJS format: `"YYYY-MM-ddTHH:mm:ss.SSSZZ"`) | Date |
 | `"10"`, `"5.34"`, `"3.14e12"` | number |
 | Any other string. | string |
