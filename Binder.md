@@ -1,5 +1,5 @@
 Creating a custom binder is done by extending the `Binder` class.
-This class contains a few functions that must or could be overridden in your custom binder.
+This class contains a few functions that must or can be overridden in your custom binder.
 
 ## Abstract functions
 ### `bind(thing: Thing, binding: Binding): boolean`
@@ -10,4 +10,4 @@ Must be overridden to return a unique key for your binder. This key is used in t
 
 ## Virtual functions
 ### `validateBinding(binding: Binding): boolean|string`
-Could be used to validate properties on the binding of a thing. Return the name of an invalid property to log it as an error and stop binding, or `true` if the properties are valid.
+Can be overridden to validate properties of a binding. Return the name of an invalid property to log it as an error and stop binding, or `true` if the properties are valid.
