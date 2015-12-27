@@ -5,3 +5,8 @@ Routes are described below as ExpressJS routes.
 
 ### `PUT /:thingId/:value`
 Sets the value of the thing with id `thingId` to `value`. Will use the default value parser to determine the correct type.
+
+| Status code | Description |
+| ----------- | ----------- |
+| 200 | Value was set correctly. |
+| 404 | There is no thing with the specified ID. |
