@@ -6,3 +6,14 @@ Things represent things in your house.
 | bindings | array | no | List of bindings for the thing. |
 | name | string | no | Human-readable name of the thing. |
 | valueSet | function | no | Called when the value of the thing is set. |
+
+## Value
+When setting the value of a thing, the value will be parsed to determine the type of the value, if it is a string.
+The value could be parsed to become one of the following types:
+
+| Type | Examples |
+| ---- | ------- |
+| boolean | `true`, `false` |
+| Date | `"2015-01-01(T12:53:37(.12345)(+0200)"` |
+| number | `10`, `5.34`, `3.14e12` |
+| string | If not parsed as a type specified above. |
