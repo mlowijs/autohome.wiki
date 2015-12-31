@@ -1,6 +1,7 @@
 ## Properties
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
+| initialize | boolean | no | Set to `true` to set the value immediately, without waiting for the interval to elapse. |
 | interval | float | yes | Interval (in seconds) between HTTP GET calls to the specified URL. |
 | transform | `function(data: string)` | no | Function to call which will transform the data returned from calling the URL to the value to set on the thing.  |
 | type | string | yes | Must be `"http"`. |
