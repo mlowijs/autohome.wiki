@@ -16,3 +16,17 @@ When setting the value of a thing, if the value is a `string`, a parser will try
 | Strings with [Moment.js format](http://momentjs.com/docs/#/displaying/) `"YYYY-MM-ddTHH:mm:ss.SSSZZ"` | Date |
 | `"10"`, `"5.34"`, `"3.14e12"` | number |
 | Any other string. | string |
+
+## Example
+    module.exports = {
+        name: "Test dingetje 2",
+        bindings: [
+            {
+                type: "http",
+                initialize: true,
+                interval: 300,
+                transform: (data) => JSON.parse(data).main.temp,
+                url: "http://api.openweathermap.org/data/2.5/weather?q=Zwolle,nl&appid=myAppId&units=metric"
+            }
+        ]
+    };
