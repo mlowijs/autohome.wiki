@@ -16,11 +16,12 @@ When setting the value of a thing, if the value is a `string`, a parser will try
 | Strings with [Moment.js format](http://momentjs.com/docs/#/displaying/) `"YYYY-MM-ddTHH:mm:ss.SSSZZ"` | Date |
 | `"10"`, `"5.34"`, `"3.14e12"` | number |
 | Any other string. | string |
+| Any other type. | unchanged |
 
 ## Example
 ```javascript
 module.exports = {
-    name: "Test dingetje 2",
+    name: "Test thing",
     bindings: [
         {
             type: "http",
@@ -31,7 +32,7 @@ module.exports = {
         }
     ],
 
-    valueSet(oldValue, things) {
+    valueSet() {
         console.log(`My new value is: '${this.value}'`);
     }
 };
