@@ -9,3 +9,12 @@
 | type | string | yes | Must be `"http"`. |
 | url | string | yes | The URL to call to get the data from. |
 | getOptions() | function | yes | Get an options object to give to request. Either this or method and url are required. |
+
+## Direction: out
+| Name | Type | Required | Description |
+| ---- | ---- | -------- | ----------- |
+| direction | string | yes | "out" does a HTTP request. |
+| method | string | yes | The HTTP method (GET, POST...) to use for the request. |
+| type | string | yes | Must be `"http"`. |
+| url | string | yes | The URL to call. |
+| getOptions() | function | yes | Get an options object to give to request. Either this or method and url are required. |
