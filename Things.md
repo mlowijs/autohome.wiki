@@ -5,7 +5,7 @@ Things represent things in your house.
 | ---- | ---- | -------- | ----------- |
 | bindings | array | no | List of bindings for the thing. |
 | name | string | no | Human-readable name of the thing. |
-| valueSet | `function(oldValue: any, things: Thing[])` | no | Called when the value of the thing is set. |
+| valueSet | `function(things: Thing[])` | no | Called when the value of the thing is set. |
 
 ## Value
 When setting the value of a thing, if the value is a `string`, a parser will try to determine the type of the value. The table below outlines which types the value could be converted to.
