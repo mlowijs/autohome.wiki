@@ -8,7 +8,11 @@ Things represent things in your house.
 | valueSet | `function(things: Thing[])` | no | Called when the value of the thing is set. |
 
 ## Value
-When setting the value of a thing, if the value is a `string`, a parser will try to determine the type of the value. The table below outlines which types the value could be converted to.
+When setting the value of a thing, if the value is a `string`, a parser will try to determine the type of the value.
+
+A value can either be 'set' or 'pushed'. When a value is 'set', the value of the thing is simply changed to the new value. When a value is 'pushed', the value of the thing is changed and the "out" bindings on the thing will be notified that the thing has a new value.
+
+The table below outlines which types the value could be converted to.
 
 | Value | Will become of type |
 | ----- | ------------------- |
