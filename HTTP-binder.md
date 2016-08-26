@@ -16,7 +16,7 @@ This binding requires that you define either the `getOptions()` function or the 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
 | direction | string | yes | "out" does an HTTP request when a value is pushed. |
-| getOptions() | function | yes | Get an options object to give to request. |
+| getOptions | function | yes | Get an options object to give to request. |
 | method | string | yes | The HTTP method (GET, POST...) to use for the request. |
 | type | string | yes | Must be `"http"`. |
 | url | string | yes | The URL to call. |
