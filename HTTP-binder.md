@@ -3,7 +3,7 @@ This binding requires that you define either the `getOptions()` function or the 
 ## Direction: in
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
-| direction | string | yes | "in" periodically does an HTTP request and sets the response on the thing. |
+| direction | string | yes | `"in"` periodically does an HTTP request and sets the response on the thing. |
 | getOptions | function | yes | Get an options object to give to request. |
 | initialize | boolean | no | Set to `true` to set the value immediately, without waiting for the interval to elapse. |
 | interval | float | yes | Interval (in seconds) between HTTP GET calls to the specified URL. |
@@ -15,7 +15,7 @@ This binding requires that you define either the `getOptions()` function or the 
 ## Direction: out
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
-| direction | string | yes | "out" does an HTTP request when a value is pushed. |
+| direction | string | yes | `"out"` does an HTTP request when a value is pushed. |
 | getOptions | function | yes | Get an options object to give to request. |
 | method | string | yes | The HTTP method (GET, POST...) to use for the request. |
 | type | string | yes | Must be `"http"`. |
