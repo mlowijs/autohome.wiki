@@ -31,7 +31,15 @@ module.exports = {
             interval: 300,
             transform(data) { JSON.parse(data).main.temp },
             url: "http://api.openweathermap.org/data/2.5/weather?q=Zwolle,nl&appid=c440dff2a92e5ca46159f2fe3e67fda9&units=metric"
-        }
+        },
+        {
+            type: "rfxcom",
+            direction: "out",
+            packetType: "lighting2",
+            subType: "ac",
+            id: 0x1068426,
+            unit: 1,
+        },
     ],
 
     valueSet() {
